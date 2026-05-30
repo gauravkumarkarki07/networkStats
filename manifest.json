@@ -1,9 +1,0 @@
-{
-  "name": "Network Stats",
-  "description": "Let's you see your network stats",
-  "version": "1.0",
-  "manifest_version": 3,
-  "action": {
-    "default_popup": "index.html"
-  }
-}
