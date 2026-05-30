@@ -2,7 +2,7 @@
   "compilerOptions": {
     "module": "nodenext",
     "target": "esnext",
-    "types": ["node", "chrome"],
+    "types": ["./node_modules/network-information-types"],
     // Other Outputs
     "sourceMap": false,
     "declaration": false,
