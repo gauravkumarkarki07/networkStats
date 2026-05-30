@@ -1,7 +1,12 @@
-let networkType = navigator.connection?.effectiveType || "unknown";
+const typeEl = document.getElementById("network-type")!;
 
 function updateNetworkType() {
-  networkType = navigator.connection?.effectiveType || "unknown";
+  const networkType = navigator.connection?.effectiveType || "unknown";
+  typeEl.textContent = networkType;
 }
 
-navigator.connection?.addEventListener("change", updateNetworkType);
+updateNetworkType();
+
+if (navigator.connection) {
+  navigator.connection.addEventListener("change", updateNetworkType);
+}
